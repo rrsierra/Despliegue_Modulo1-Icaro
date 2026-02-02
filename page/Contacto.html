@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RS-Contacto</title>
+    <!-- icono barra de navegacion -->
+    <link rel="shortcut icon" href="../assets/logo-empresa.jpeg" type="image/x-icon" >
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../styles/style.css">
+    <!-- Fuente de Pagina -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu Ecabezado -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top ">
+            <div class="container-fluid">
+                <!-- Logo Empresa -->
+                <a class="navbar-brand"  href="../index.html">
+                    <img src="../assets/logo-empresa.jpeg".alt="logo-empresa" height="50">
+                </a>
+
+                <!-- boton aburguesa -->
+                <button class="navbar-toggler"  
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav"
+                    ><span class="navbar-toggler-icon"></span>
+                    
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="../page/Productos.html">PRODUCTOS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../page/RRHH.html">RRHH</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../page/Contacto.html">CONTACTO</a></li>
+
+                    </ul>
+
+                </div>
+            </div>
+
+        </nav>
+        
+        
+
+    </header>
+
+    <!-- hero (contenido) -->
+    
+<main class="container mt-5 pt-5">
+
+  <!-- Título -->
+  <section class="text-center mb-5">
+    <h2 class="fw-bold">Contacto</h2>
+    <p class="text-muted mt-3">
+      ¿Tenés una consulta o querés solicitar una propuesta?
+      Nuestro equipo está listo para ayudarte.
+    </p>
+  </section>
+
+  <!-- Info + Formulario -->
+  <section class="row g-4 mb-5">
+
+    <!-- Información de contacto -->
+    <div class="col-lg-5">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h4 class="card-title mb-3">RS Gestión Digital</h4>
+
+          <p>
+            Brindamos soluciones tecnológicas orientadas a optimizar los procesos
+            administrativos y de gestión de empresas.
+          </p>
+
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              📧 <strong>Email:</strong> contacto@rsgestiondigital.com
+            </li>
+            <li class="mb-2">
+              📞 <strong>Teléfono:</strong> +54 9 3843 456895
+            </li>
+            <li class="mb-2">
+              📍 <strong>Ubicación:</strong> Quimili-Santigo del Estero-Argentina
+            </li>
+            <li class="mb-2">
+              🕒 <strong>Horario:</strong> Lunes a Viernes · 9 a 18 hs
+            </li>
+          </ul>
+
+          <p class="fw-bold mt-3">
+            Respondemos a la brevedad para acompañarte en tu proyecto.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulario -->
+    <div class="col-lg-7">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h4 class="card-title mb-4 text-center">
+            Envíanos tu consulta
+          </h4>
+
+          <form>
+
+            <div class="mb-3">
+              <label class="form-label">Nombre y Apellido</label>
+              <input type="text" class="form-control" required placeholder="Nombre y Apellido">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Correo Electrónico</label>
+              <input type="email" class="form-control" required placeholder="correo@ejemplo.com">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Teléfono</label>
+              <input type="tel" class="form-control" placeholder="Opcional">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Motivo de la consulta</label>
+              <select class="form-select" required>
+                <option value="" selected disabled>Seleccionar opción</option>
+                <option>Solicitud de presupuesto</option>
+                <option>Información sobre productos</option>
+                <option>Soporte técnico</option>
+                <option>Otros</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label">Mensaje</label>
+              <textarea class="form-control" rows="4" required placeholder="Escribí tu consulta aquí"></textarea>
+            </div>
+
+            <div class="d-flex justify-content-end">
+              <button type="submit" class="btn btn-primary">
+                Enviar mensaje
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- Pie de Pagina -->
+<footer class="footer mt-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+        <small>© 2025 RS Gestión Digital · Todos los derechos reservados</small>
+      </div>
+
+      <div class="col-md-6 text-center text-md-end">
+        <small>Desarrollado por <strong>RS Gestión Digital</strong></small>
+      </div>
+
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
