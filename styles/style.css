@@ -1,0 +1,70 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+        padding-top: 80px;
+}
+
+/* NAVBAR */
+.navbar-dark {
+                background-color: #091326;
+}
+
+/* HERO */
+.hero {
+        padding: 100px 15% 60px;
+        text-align: center;
+        background-color: #ffffff;
+
+        animation: fadeUp 0.8s ease-out;
+}
+
+.hero h1 {
+            margin-bottom: 20px;
+            font-weight: 700;
+}
+
+.hero p {
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.6;
+}
+
+/* TARJETAS-Tarjetas */
+.card {
+        border-radius: 12px;
+        overflow: hidden;
+        opacity: 0;
+        transform: translateY(40px);
+        animation: fadeUp 0.8s ease-out forwards;
+}
+
+/* Animación escalonada */
+.col-lg-3:nth-child(1) .card { animation-delay: 0.2s; }
+.col-lg-3:nth-child(2) .card { animation-delay: 0.4s; }
+.col-lg-3:nth-child(3) .card { animation-delay: 0.6s; }
+.col-lg-3:nth-child(4) .card { animation-delay: 0.8s; }
+
+/* Hover */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  transition: transform 0.3s ease;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* KEYFRAMES */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
